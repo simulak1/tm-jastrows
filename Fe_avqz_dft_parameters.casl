@@ -1,0 +1,83 @@
+JASTROW:
+  TERM 1:
+    Rank: [ 2, 0 ]
+    Rules: [ 1=2 ]
+    e-e basis: [ Type: natural power, Order: 9 ]
+    e-e cutoff:
+      Type: polynomial
+      Constants: [ C: 3 ]
+      Parameters:
+        Channel 1-2:
+          L: [ 4.50000000000000, fixed, limits: [ 1.000000000000000E-003, +Inf
+               ] ]
+    Linear parameters:
+      Channel 1-2:
+        c_2: [ 0.392200039134165, optimizable ]
+        c_3: [ -0.335697909804206, optimizable ]
+        c_4: [ 0.277780023407034, optimizable ]
+        c_5: [ -0.143017982844459, optimizable ]
+        c_6: [ 2.780043703667155E-002, optimizable ]
+        c_7: [ 4.590407327529823E-003, optimizable ]
+        c_8: [ -2.549128006809212E-003, optimizable ]
+        c_9: [ 2.852383763726964E-004, optimizable ]
+  TERM 2:
+    Rank: [ 1, 1 ]
+    Rules: [ Z, 1=2 ]
+    e-n basis: [ Type: natural power, Order: 9 ]
+    e-n cutoff:
+      Type: polynomial
+      Constants: [ C: 3 ]
+      Parameters:
+        Channel 1-n1:
+          L: [ 1.00000000000000, fixed, limits: [ 1.000000000000000E-003, +Inf
+               ] ]
+    Linear parameters:
+      Channel 1-n1:
+        c_2: [ 0.431408611786055, optimizable ]
+        c_3: [ 5.18119672767145, optimizable ]
+        c_4: [ -61.0819205845636, optimizable ]
+        c_5: [ 345.334277466373, optimizable ]
+        c_6: [ -989.578786712733, optimizable ]
+        c_7: [ 1559.21782434186, optimizable ]
+        c_8: [ -1274.89688476461, optimizable ]
+        c_9: [ 427.339572985914, optimizable ]
+  TERM 3:
+    Rank: [ 2, 1 ]
+    Rules: [ Z, 1=2 ]
+    e-e basis: [ Type: natural power, Order: 4 ]
+    e-n basis: [ Type: natural power, Order: 4 ]
+    e-n cutoff:
+      Type: polynomial
+      Constants: [ C: 3 ]
+      Parameters:
+        Channel 1-n1:
+          L: [ 1.00000000000000, fixed, limits: [ 1.000000000000000E-003, +Inf
+               ] ]
+    Linear parameters:
+      Channel 1-1-n1:
+        c_1,2,2: [ 0.340870730502623, optimizable ]
+        c_1,3,2: [ 0.981702762383726, optimizable ]
+        c_1,3,3: [ -3.74193217356405, optimizable ]
+        c_1,4,2: [ 22.4557895274113, optimizable ]
+        c_1,4,3: [ -50.8880548470872, optimizable ]
+        c_1,4,4: [ 85.2830292690427, optimizable ]
+        c_2,3,1: [ 1.98247128218041, optimizable ]
+        c_2,4,2: [ -65.9364461888355, optimizable ]
+        c_3,1,1: [ -1.48799663392518, optimizable ]
+        c_3,2,1: [ -0.680726879907195, optimizable ]
+        c_3,2,2: [ 27.8934503672961, optimizable ]
+        c_3,3,1: [ 1.23794126889610, optimizable ]
+        c_3,3,2: [ -17.1592615745031, optimizable ]
+        c_3,3,3: [ -112.354421076988, optimizable ]
+        c_3,4,2: [ 156.254020595045, optimizable ]
+        c_3,4,3: [ -74.0668906226648, optimizable ]
+        c_3,4,4: [ -79.5984984952438, optimizable ]
+        c_4,1,1: [ 7.22374099763609, optimizable ]
+        c_4,2,1: [ -23.5383114023677, optimizable ]
+        c_4,2,2: [ 72.8487034831842, optimizable ]
+        c_4,3,1: [ 39.3378944093577, optimizable ]
+        c_4,3,2: [ -147.605955130017, optimizable ]
+        c_4,3,3: [ 368.300574345312, optimizable ]
+        c_4,4,2: [ -7.52432178284867, optimizable ]
+        c_4,4,3: [ -99.7122786855299, optimizable ]
+        c_4,4,4: [ 85.9362711095707, optimizable ]
